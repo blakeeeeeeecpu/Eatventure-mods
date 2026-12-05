@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eatventure Mod Menu</title>
+
+<style>
+body {
+    background: #101820;
+    color: white;
+    font-family: Arial;
+    padding: 20px;
+}
+
+h1 {
+    color: #00e69a;
+    text-align: center;
+}
+
+.card {
+    background: #202c38;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 15px;
+}
+
+button {
+    background: #00c987;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+}
+
+.status {
+    color: #00e69a;
+}
+</style>
+</head>
+
+<body>
+
+<h1>EATVENTURE MENU</h1>
+
+<div class="card">
+<h2>Dashboard</h2>
+<p>Menu status: <span class="status">ACTIVE</span></p>
+<p>Demo coins: <span id="coins">1000</span></p>
+<p>Demo gems: <span id="gems">50</span></p>
+</div>
+
+<div class="card">
+<h2>Speed Settings</h2>
+<input type="range" min="1" max="10" value="1"
+oninput="speed.innerText=this.value+'x'">
+<p>Speed: <span id="speed">1x</span></p>
+</div>
+
+<div class="card">
+<h2>Coin Settings</h2>
+<button onclick="coins.innerText=Number(coins.innerText)+1000">
+Add 1000 demo coins
+</button>
+</div>
+
+<div class="card">
+<h2>Gem Settings</h2>
+<button onclick="gems.innerText=Number(gems.innerText)+10">
+Add 10 demo gems
+</button>
+</div>
+
+<div class="card">
+<h2>Admin Panel</h2>
+<button onclick="alert('Demo admin panel activated')">
+Open Admin Panel
+</button>
+</div>
+
+<div class="card">
+<h2>Features</h2>
+<label><input type="checkbox"> Auto Upgrade Demo</label>
+<br><br>
+<label><input type="checkbox"> Speed Mode Demo</label>
+<br><br>
+<label><input type="checkbox"> Coin Mode Demo</label>
+</div>
+
+<p style="text-align:center;color:gray">
+Standalone prototype v1.0
+</p>
+
+</body>
+</html>
